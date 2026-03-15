@@ -1,4 +1,4 @@
-import React, { useState, useRef } from 'react';
+import { useState, useRef } from 'react';
 import { Play, Loader2, Volume2, Settings2, Download, Mic2 } from 'lucide-react';
 
 const SPEAKERS = [
